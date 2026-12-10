@@ -4,8 +4,8 @@ import os
 import time
 import serial
 
-PUERTO = "/dev/rfcomm0"   # Usa "/dev/ttyACM0" si mandas datos por el cable USB
-BAUDRATE = 9600           # Usa 115200 si usas "/dev/ttyACM0"
+PUERTO = "/dev/ttyACM0"
+BAUDRATE = 115200
 
 carpeta = os.path.dirname(os.path.abspath(__file__))
 archivo_csv = os.path.join(
